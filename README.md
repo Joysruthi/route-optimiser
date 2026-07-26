@@ -1,4 +1,4 @@
-# Next.js Portfolio Project
+# Next.js 
 
 A modern web application built with Next.js 15, TypeScript, and Tailwind CSS.
 
